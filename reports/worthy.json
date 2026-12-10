@@ -1,0 +1,790 @@
+{
+  "site": "https://istanakoi.id",
+  "generated": "2026-12-10",
+  "urls": [
+    {
+      "url": "/bibit-koi/",
+      "score": 87
+    },
+    {
+      "url": "/blog/",
+      "score": 87
+    },
+    {
+      "url": "/blog/page/10/",
+      "score": 81
+    },
+    {
+      "url": "/blog/page/11/",
+      "score": 87
+    },
+    {
+      "url": "/blog/page/12/",
+      "score": 87
+    },
+    {
+      "url": "/blog/page/2/",
+      "score": 87
+    },
+    {
+      "url": "/blog/page/3/",
+      "score": 87
+    },
+    {
+      "url": "/blog/page/4/",
+      "score": 81
+    },
+    {
+      "url": "/blog/page/5/",
+      "score": 81
+    },
+    {
+      "url": "/blog/page/6/",
+      "score": 81
+    },
+    {
+      "url": "/blog/page/7/",
+      "score": 81
+    },
+    {
+      "url": "/blog/page/8/",
+      "score": 81
+    },
+    {
+      "url": "/blog/page/9/",
+      "score": 81
+    },
+    {
+      "url": "/budidaya/",
+      "score": 87
+    },
+    {
+      "url": "/ikan/ai-goromo/",
+      "score": 90
+    },
+    {
+      "url": "/ikan/aka-hajiro/",
+      "score": 90
+    },
+    {
+      "url": "/ikan/asagi/",
+      "score": 90
+    },
+    {
+      "url": "/ikan/beni-kumonryu/",
+      "score": 90
+    },
+    {
+      "url": "/ikan/benigoi/",
+      "score": 90
+    },
+    {
+      "url": "/ikan/budo-goromo/",
+      "score": 90
+    },
+    {
+      "url": "/ikan/chagoi/",
+      "score": 90
+    },
+    {
+      "url": "/ikan/doitsu-hariwake/",
+      "score": 90
+    },
+    {
+      "url": "/ikan/goromo/",
+      "score": 90
+    },
+    {
+      "url": "/ikan/goshiki-goromo/",
+      "score": 90
+    },
+    {
+      "url": "/ikan/haijiro/",
+      "score": 90
+    },
+    {
+      "url": "/ikan/hariwake/",
+      "score": 90
+    },
+    {
+      "url": "/ikan/hikarimoyomono/",
+      "score": 90
+    },
+    {
+      "url": "/ikan/",
+      "score": 90
+    },
+    {
+      "url": "/ikan/kawarimono/",
+      "score": 90
+    },
+    {
+      "url": "/ikan/ki-utsuri/",
+      "score": 90
+    },
+    {
+      "url": "/ikan/kigoi/",
+      "score": 90
+    },
+    {
+      "url": "/ikan/kikusui/",
+      "score": 90
+    },
+    {
+      "url": "/ikan/kin-showa/",
+      "score": 90
+    },
+    {
+      "url": "/ikan/kinginrin/",
+      "score": 90
+    },
+    {
+      "url": "/ikan/kohaku/",
+      "score": 90
+    },
+    {
+      "url": "/ikan/kujaku/",
+      "score": 90
+    },
+    {
+      "url": "/ikan/kumonryu/",
+      "score": 90
+    },
+    {
+      "url": "/ikan/kumpay-slayer/",
+      "score": 90
+    },
+    {
+      "url": "/ikan/matsuba/",
+      "score": 90
+    },
+    {
+      "url": "/ikan/midorigoi/",
+      "score": 90
+    },
+    {
+      "url": "/ikan/nagashima/",
+      "score": 90
+    },
+    {
+      "url": "/ikan/nezu-ogon/",
+      "score": 90
+    },
+    {
+      "url": "/ikan/ochiba-sigure/",
+      "score": 90
+    },
+    {
+      "url": "/ikan/ogon-platinum/",
+      "score": 90
+    },
+    {
+      "url": "/ikan/ogon-yamabuki/",
+      "score": 87
+    },
+    {
+      "url": "/ikan/ogon/",
+      "score": 90
+    },
+    {
+      "url": "/ikan/orenji-ogon/",
+      "score": 90
+    },
+    {
+      "url": "/ikan/shiro-bekko/",
+      "score": 90
+    },
+    {
+      "url": "/ikan/shiro-utsuri/",
+      "score": 87
+    },
+    {
+      "url": "/ikan/showasansoku/",
+      "score": 87
+    },
+    {
+      "url": "/ikan/shusui-yamaju/",
+      "score": 87
+    },
+    {
+      "url": "/ikan/shusui/",
+      "score": 87
+    },
+    {
+      "url": "/ikan/soragoi/",
+      "score": 87
+    },
+    {
+      "url": "/ikan/sumi-goromo/",
+      "score": 87
+    },
+    {
+      "url": "/ikan/taisho-sanke/",
+      "score": 87
+    },
+    {
+      "url": "/ikan/tancho-goromo/",
+      "score": 87
+    },
+    {
+      "url": "/ikan/tancho-goshiki/",
+      "score": 87
+    },
+    {
+      "url": "/ikan/tancho-kikusui/",
+      "score": 87
+    },
+    {
+      "url": "/ikan/tancho-kohaku/",
+      "score": 87
+    },
+    {
+      "url": "/ikan/tancho-kujaku/",
+      "score": 87
+    },
+    {
+      "url": "/ikan/tancho-sanke/",
+      "score": 87
+    },
+    {
+      "url": "/ikan/tancho-showa/",
+      "score": 87
+    },
+    {
+      "url": "/ikan/tancho/",
+      "score": 87
+    },
+    {
+      "url": "/ikan/utsurimono/",
+      "score": 87
+    },
+    {
+      "url": "/ikan/yamato-nishiki/",
+      "score": 87
+    },
+    {
+      "url": "/jenis/kolam/",
+      "score": 87
+    },
+    {
+      "url": "/jenis/kolam/page/10/",
+      "score": 81
+    },
+    {
+      "url": "/jenis/kolam/page/2/",
+      "score": 81
+    },
+    {
+      "url": "/jenis/kolam/page/3/",
+      "score": 81
+    },
+    {
+      "url": "/jenis/kolam/page/4/",
+      "score": 81
+    },
+    {
+      "url": "/jenis/kolam/page/5/",
+      "score": 81
+    },
+    {
+      "url": "/jenis/kolam/page/6/",
+      "score": 81
+    },
+    {
+      "url": "/jenis/kolam/page/7/",
+      "score": 81
+    },
+    {
+      "url": "/jenis/kolam/page/8/",
+      "score": 81
+    },
+    {
+      "url": "/jenis/kolam/page/9/",
+      "score": 81
+    },
+    {
+      "url": "/jenis/penyakit/",
+      "score": 87
+    },
+    {
+      "url": "/jenis/penyakit/page/2/",
+      "score": 81
+    },
+    {
+      "url": "/kolam-koi/",
+      "score": 87
+    },
+    {
+      "url": "/kolam/ambon/",
+      "score": 87
+    },
+    {
+      "url": "/kolam/balikpapan/",
+      "score": 87
+    },
+    {
+      "url": "/kolam/banda-aceh/",
+      "score": 87
+    },
+    {
+      "url": "/kolam/bandar-lampung/",
+      "score": 81
+    },
+    {
+      "url": "/kolam/bandung/",
+      "score": 81
+    },
+    {
+      "url": "/kolam/banjar/",
+      "score": 87
+    },
+    {
+      "url": "/kolam/banjarbaru/",
+      "score": 87
+    },
+    {
+      "url": "/kolam/banjarmasin/",
+      "score": 81
+    },
+    {
+      "url": "/kolam/batam/",
+      "score": 81
+    },
+    {
+      "url": "/kolam/batang/",
+      "score": 81
+    },
+    {
+      "url": "/kolam/batu/",
+      "score": 81
+    },
+    {
+      "url": "/kolam/bau-bau/",
+      "score": 87
+    },
+    {
+      "url": "/kolam/bekasi/",
+      "score": 87
+    },
+    {
+      "url": "/kolam/bengkulu/",
+      "score": 81
+    },
+    {
+      "url": "/kolam/bima/",
+      "score": 81
+    },
+    {
+      "url": "/kolam/binjai/",
+      "score": 81
+    },
+    {
+      "url": "/kolam/bitung/",
+      "score": 87
+    },
+    {
+      "url": "/kolam/blitar/",
+      "score": 81
+    },
+    {
+      "url": "/kolam/blora/",
+      "score": 87
+    },
+    {
+      "url": "/kolam/bogor/",
+      "score": 81
+    },
+    {
+      "url": "/kolam/bojonegoro/",
+      "score": 87
+    },
+    {
+      "url": "/kolam/bontang/",
+      "score": 87
+    },
+    {
+      "url": "/kolam/boyolali/",
+      "score": 81
+    },
+    {
+      "url": "/kolam/brebes/",
+      "score": 81
+    },
+    {
+      "url": "/kolam/bukit-tinggi/",
+      "score": 81
+    },
+    {
+      "url": "/kolam/cilacap/",
+      "score": 87
+    },
+    {
+      "url": "/kolam/cilegon/",
+      "score": 81
+    },
+    {
+      "url": "/kolam/cimahi/",
+      "score": 81
+    },
+    {
+      "url": "/kolam/cirebon/",
+      "score": 87
+    },
+    {
+      "url": "/kolam/denpasar/",
+      "score": 81
+    },
+    {
+      "url": "/kolam/depok/",
+      "score": 81
+    },
+    {
+      "url": "/kolam/dumai/",
+      "score": 87
+    },
+    {
+      "url": "/kolam/gorontalo/",
+      "score": 87
+    },
+    {
+      "url": "/kolam/gresik/",
+      "score": 81
+    },
+    {
+      "url": "/kolam/jakarta-barat/",
+      "score": 81
+    },
+    {
+      "url": "/kolam/jakarta-pusat/",
+      "score": 81
+    },
+    {
+      "url": "/kolam/jakarta-selatan/",
+      "score": 81
+    },
+    {
+      "url": "/kolam/jakarta-timur/",
+      "score": 87
+    },
+    {
+      "url": "/kolam/jakarta-utara/",
+      "score": 87
+    },
+    {
+      "url": "/kolam/jambi/",
+      "score": 81
+    },
+    {
+      "url": "/kolam/jayapura/",
+      "score": 81
+    },
+    {
+      "url": "/kolam/jepara/",
+      "score": 81
+    },
+    {
+      "url": "/kolam/kediri/",
+      "score": 87
+    },
+    {
+      "url": "/kolam/kepulauan-seribu/",
+      "score": 87
+    },
+    {
+      "url": "/kolam/kudus/",
+      "score": 87
+    },
+    {
+      "url": "/kolam/kupang/",
+      "score": 81
+    },
+    {
+      "url": "/kolam/lamongan/",
+      "score": 81
+    },
+    {
+      "url": "/kolam/langsa/",
+      "score": 81
+    },
+    {
+      "url": "/kolam/lhokseumawe/",
+      "score": 87
+    },
+    {
+      "url": "/kolam/lubuklinggau/",
+      "score": 87
+    },
+    {
+      "url": "/kolam/lumajang/",
+      "score": 81
+    },
+    {
+      "url": "/kolam/madiun/",
+      "score": 81
+    },
+    {
+      "url": "/kolam/magelang/",
+      "score": 81
+    },
+    {
+      "url": "/kolam/magetan/",
+      "score": 81
+    },
+    {
+      "url": "/kolam/makassar/",
+      "score": 87
+    },
+    {
+      "url": "/kolam/malang/",
+      "score": 81
+    },
+    {
+      "url": "/kolam/manado/",
+      "score": 81
+    },
+    {
+      "url": "/kolam/mataram/",
+      "score": 81
+    },
+    {
+      "url": "/kolam/medan/",
+      "score": 87
+    },
+    {
+      "url": "/kolam/metro/",
+      "score": 87
+    },
+    {
+      "url": "/kolam/mojokerto/",
+      "score": 87
+    },
+    {
+      "url": "/kolam/nganjuk/",
+      "score": 81
+    },
+    {
+      "url": "/kolam/ngawi/",
+      "score": 81
+    },
+    {
+      "url": "/kolam/pacitan/",
+      "score": 87
+    },
+    {
+      "url": "/kolam/padang-sidempuan/",
+      "score": 81
+    },
+    {
+      "url": "/kolam/padang/",
+      "score": 87
+    },
+    {
+      "url": "/kolam/palangkaraya/",
+      "score": 81
+    },
+    {
+      "url": "/kolam/palembang/",
+      "score": 81
+    },
+    {
+      "url": "/kolam/palopo/",
+      "score": 81
+    },
+    {
+      "url": "/kolam/palu/",
+      "score": 81
+    },
+    {
+      "url": "/kolam/pangkalpinang/",
+      "score": 81
+    },
+    {
+      "url": "/kolam/parepare/",
+      "score": 81
+    },
+    {
+      "url": "/kolam/pasuruan/",
+      "score": 87
+    },
+    {
+      "url": "/kolam/pati/",
+      "score": 87
+    },
+    {
+      "url": "/kolam/pekalongan/",
+      "score": 87
+    },
+    {
+      "url": "/kolam/pekanbaru/",
+      "score": 81
+    },
+    {
+      "url": "/kolam/pematangsiantar/",
+      "score": 87
+    },
+    {
+      "url": "/kolam/pontianak/",
+      "score": 81
+    },
+    {
+      "url": "/kolam/prabumulih/",
+      "score": 81
+    },
+    {
+      "url": "/kolam/probolinggo/",
+      "score": 81
+    },
+    {
+      "url": "/kolam/salatiga/",
+      "score": 81
+    },
+    {
+      "url": "/kolam/samarinda/",
+      "score": 81
+    },
+    {
+      "url": "/kolam/semarang/",
+      "score": 87
+    },
+    {
+      "url": "/kolam/serang/",
+      "score": 87
+    },
+    {
+      "url": "/kolam/sidoarjo/",
+      "score": 87
+    },
+    {
+      "url": "/kolam/singkawang/",
+      "score": 81
+    },
+    {
+      "url": "/kolam/solo/",
+      "score": 81
+    },
+    {
+      "url": "/kolam/sorong/",
+      "score": 87
+    },
+    {
+      "url": "/kolam/sukabumi/",
+      "score": 87
+    },
+    {
+      "url": "/kolam/surabaya/",
+      "score": 81
+    },
+    {
+      "url": "/kolam/surakarta/",
+      "score": 87
+    },
+    {
+      "url": "/kolam/tangerang/",
+      "score": 87
+    },
+    {
+      "url": "/kolam/tanjungbalai/",
+      "score": 81
+    },
+    {
+      "url": "/kolam/tanjungpinang/",
+      "score": 81
+    },
+    {
+      "url": "/kolam/tarakan/",
+      "score": 81
+    },
+    {
+      "url": "/kolam/tasikmalaya/",
+      "score": 81
+    },
+    {
+      "url": "/kolam/tebingtinggi/",
+      "score": 81
+    },
+    {
+      "url": "/kolam/tegal/",
+      "score": 87
+    },
+    {
+      "url": "/kolam/ternate/",
+      "score": 87
+    },
+    {
+      "url": "/kolam/tuban/",
+      "score": 81
+    },
+    {
+      "url": "/kolam/yogyakarta/",
+      "score": 81
+    },
+    {
+      "url": "/kontak-kami/",
+      "score": 82
+    },
+    {
+      "url": "/pakan-koi/",
+      "score": 87
+    },
+    {
+      "url": "/penyakit-koi/",
+      "score": 87
+    },
+    {
+      "url": "/penyakit/aeromonas-hydrophila/",
+      "score": 85
+    },
+    {
+      "url": "/penyakit/blood-brown/",
+      "score": 85
+    },
+    {
+      "url": "/penyakit/cloudy-eye-katarak/",
+      "score": 85
+    },
+    {
+      "url": "/penyakit/dropsi-pine-cone/",
+      "score": 85
+    },
+    {
+      "url": "/penyakit/gill-flukes-skin-flukes/",
+      "score": 87
+    },
+    {
+      "url": "/penyakit/hikkui/",
+      "score": 87
+    },
+    {
+      "url": "/penyakit/infeksi-jamur-saprolegnia-saprolegniasis/",
+      "score": 85
+    },
+    {
+      "url": "/penyakit/kutu-bulat-argulosis/",
+      "score": 85
+    },
+    {
+      "url": "/penyakit/parasit-protozoa/",
+      "score": 81
+    },
+    {
+      "url": "/penyakit/pop-eye-exophthalmia/",
+      "score": 85
+    },
+    {
+      "url": "/penyakit/white-spot-icht/",
+      "score": 85
+    },
+    {
+      "url": "/privacy-policy/",
+      "score": 87
+    },
+    {
+      "url": "/tentag-kami/",
+      "score": 85
+    },
+    {
+      "url": "/terms-and-conditions/",
+      "score": 87
+    }
+  ]
+}
